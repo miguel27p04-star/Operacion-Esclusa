@@ -1,0 +1,3 @@
+Defaults logfile="/var/log/sudo-esclusa.log"
+%esclusa_admin ALL=(ALL:ALL) ALL
+%esclusa_operadores ALL=(root) /usr/bin/systemctl status cron.service --no-pager

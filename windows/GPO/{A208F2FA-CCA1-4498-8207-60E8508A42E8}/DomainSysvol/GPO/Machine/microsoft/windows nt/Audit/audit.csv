@@ -1,0 +1,14 @@
+Nombre de equipo,Destino de directiva,Subcategoría,GUID de subcategoría,Configuración de inclusión,Configuración de exclusión,Valor de configuración
+,Sistema,Auditar servicio de autenticación Kerberos,{0cce9242-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar operaciones de vales de servicio Kerberos,{0cce9240-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar administración de cuentas de equipo,{0cce9236-69ae-11d9-bed3-505054503030},Aciertos,,1
+,Sistema,Auditar administración de grupos de seguridad,{0cce9237-69ae-11d9-bed3-505054503030},Aciertos,,1
+,Sistema,Auditar administración de cuentas de usuario,{0cce9235-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar actividad DPAPI,{0cce922d-69ae-11d9-bed3-505054503030},Aciertos,,1
+,Sistema,Auditar bloqueo de cuentas,{0cce9217-69ae-11d9-bed3-505054503030},Errores,,2
+,Sistema,Auditoría de pertenencia a grupos,{0cce9249-69ae-11d9-bed3-505054503030},Aciertos,,1
+,Sistema,Auditar inicio de sesión,{0cce9215-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar inicio de sesión especial,{0cce921b-69ae-11d9-bed3-505054503030},Aciertos,,1
+,Sistema,Auditar recurso compartido de archivos detallado,{0cce9244-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar recurso compartido de archivos,{0cce9224-69ae-11d9-bed3-505054503030},Aciertos y errores,,3
+,Sistema,Auditar cambio de directiva de autenticación,{0cce9230-69ae-11d9-bed3-505054503030},Aciertos,,1

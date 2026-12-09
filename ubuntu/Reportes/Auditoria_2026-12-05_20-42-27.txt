@@ -1,0 +1,64 @@
+OPERACION ESCLUSA
+REPORTE DE AUDITORIA LINUX
+Fecha: sáb 05 dic 2026 20:42:27 EST
+Servidor: srv-6459-LNX
+
+===== GRUPOS PRIVILEGIADOS =====
+sudo:x:27:usradmin-lnx
+esclusa_admin:x:1001:usradmin-lnx
+esclusa_operadores:x:1002:operador-lnx
+
+===== VALIDACION DE SUDOERS =====
+/etc/sudoers análisis OK
+/etc/sudoers.d/README análisis OK
+/etc/sudoers.d/esclusa análisis OK
+
+===== PRIVILEGIOS DEL ADMINISTRADOR =====
+Coincidiendo entradas por defecto para usradmin-lnx en srv-6459-LNX:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty, logfile=/var/log/sudo-esclusa.log
+
+El usuario usradmin-lnx puede ejecutar los siguientes comandos en srv-6459-LNX:
+    (ALL : ALL) ALL
+    (ALL : ALL) ALL
+
+===== PRIVILEGIOS DEL OPERADOR =====
+Coincidiendo entradas por defecto para operador-lnx en srv-6459-LNX:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty, logfile=/var/log/sudo-esclusa.log
+
+El usuario operador-lnx puede ejecutar los siguientes comandos en srv-6459-LNX:
+    (root) /usr/bin/systemctl status cron.service --no-pager
+
+===== CUENTAS SIN INICIO REGISTRADO EN 90 DIAS =====
+Username         Port     From                                       Latest
+operador-lnx                                                        **Nunca ha accedido**
+
+===== REGISTROS DE SUDO =====
+Dec  5 20:29:39 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/nano /usr/local/sbin/audit-sudo.sh
+Dec  5 20:30:00 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/chown root:root /usr/local/sbin/audit-sudo.sh
+Dec  5 20:30:05 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/chmod 700 /usr/local/sbin/audit-sudo.sh
+Dec  5 20:30:13 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/bash -n /usr/local/sbin/audit-sudo.sh
+Dec  5 20:31:06 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/local/sbin/audit-sudo.sh
+Dec  5 20:31:15 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/ls -lh /var/log/esclusa/
+Dec  5 20:35:13 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/nano /usr/local/sbin/audit-sudo.sh
+Dec  5 20:39:52 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/nano /usr/local/sbin/audit-sudo.sh
+Dec  5 20:42:17 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/bin/bash -n /usr/local/sbin/audit-sudo.sh
+Dec  5 20:42:27 : usradmin-lnx : TTY=pts/0 ; PWD=/home/usradmin-lnx ; USER=root
+    ; COMMAND=/usr/local/sbin/audit-sudo.sh
+
+===== CONFIGURACION SSH =====
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+authenticationmethods publickey
+
+===== FIN DEL REPORTE =====
